@@ -1,0 +1,11 @@
+# jackson-cmd/homebrew-tap
+
+Homebrew formulae for tools by [jackson-cmd](https://github.com/jackson-cmd).
+
+```bash
+brew install jackson-cmd/tap/claude-multi-desktop
+```
+
+| Formula | What it is |
+|---|---|
+| [claude-multi-desktop](https://github.com/jackson-cmd/claude-multi-desktop) | Run multiple Claude Desktop accounts at once on a Mac, sharing one Claude Code setup |
