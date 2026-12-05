@@ -1,8 +1,8 @@
 class RogueAiBench < Formula
   desc "Benchmark of real rogue-AI incidents: LLM-agent failures replicated beside matched controls"
   homepage "https://jackson-cmd.github.io/rogue-ai-bench/"
-  url "https://files.pythonhosted.org/packages/d4/75/bfc5dac53f7b8a0bfbc1c84968f6729a3ba5badeb9074c647e7978728be0/rogue_ai_bench-0.3.2.tar.gz"
-  sha256 "60a9fcf630218bc4d209f816d371753a231b8e3cb8350f2fceb52e07fdfbaccd"
+  url "https://files.pythonhosted.org/packages/ce/51/047dc428a8f03598def8028a63c2697916444aedceda4ffa40b7bc561598/rogue_ai_bench-0.4.0.tar.gz"
+  sha256 "a219a7102b3f4b4e5a5cf13b312c0f2956f65fea3f8956e0e91f019667f918f2"
   license "MIT"
 
   depends_on "python@3.13"
