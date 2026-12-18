@@ -1,8 +1,8 @@
 class ClaudeMultiDesktop < Formula
   desc "Run multiple Claude Desktop accounts at once, sharing one Claude Code setup"
   homepage "https://jackson-cmd.github.io/claude-multi-desktop/"
-  url "https://github.com/jackson-cmd/claude-multi-desktop/archive/refs/tags/v0.1.5.tar.gz"
-  sha256 "a2516bcbac2e7137a647a5443247ea1e5ce8e8ee51688e38f81600bd106c7ab1"
+  url "https://github.com/jackson-cmd/claude-multi-desktop/archive/refs/tags/v0.1.6.tar.gz"
+  sha256 "016a4852a609364297140a1909df30aad93df505e8cd8a61b7852ef4bcc5d170"
   license "MIT"
 
   depends_on :macos
